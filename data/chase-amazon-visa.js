@@ -35,7 +35,7 @@
     { section: "Sign-On Bonus (First Year Only)", name: "$50 Amazon Gift Card", desc: "$50 Amazon Gift Card loaded instantly on approval. No Prime membership required.", min: 0, max: 50, default: 47.5, firstYearOnly: true },
 
     // Earning Potential (annual estimate)
-    { section: "Earning Potential (annual estimate)", name: "3% Back at Amazon & Whole Foods", desc: "3% back at Amazon.com, Audible, and Whole Foods Market (no Prime required). Estimate annual dollar value earned.", min: 0, max: 600, default: 0, comment: "No Prime membership required. With an eligible Prime membership these purchases instead earn 5% — consider the Prime Visa if you're a Prime member." },
+    { section: "Earning Potential (annual estimate)", name: "3% Back at Amazon & Whole Foods", desc: "3% back at Amazon.com, Audible, and Whole Foods Market (no Prime required). Estimate annual dollar value earned.", min: 0, max: 600, default: 0, comment: "No Prime membership required. With an eligible Prime membership these purchases instead earn 5% — consider the Amazon Prime Visa if you're a Prime member." },
     { name: "3% Back on Chase Travel", desc: "3% back on travel booked through Chase Travel. Estimate annual dollar value earned.", min: 0, max: 300, default: 0 },
     { name: "2% Back at Gas, Restaurants & Transit", desc: "2% back at gas stations, restaurants, and on local transit/commuting (including rideshare). Estimate annual dollar value earned.", min: 0, max: 300, default: 0 },
     { name: "1% Back on All Other Purchases", desc: "1% back on all other purchases anywhere Visa is accepted. Estimate annual dollar value earned.", min: 0, max: 300, default: 0 },

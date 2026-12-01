@@ -1,7 +1,7 @@
-// Prime Visa (Amazon Prime Rewards Visa Signature Card) data
+// Amazon Prime Visa (Amazon Prime Rewards Visa Signature Card) data
 (function() {
   const terms = {
-    "$200 Amazon Gift Card": `Prime members, get a $200 Amazon Gift Card (limited-time offer; normally $150) instantly loaded into your Amazon account's Gift Card Balance on approval of your credit card application. This credit card is available to you if you do not currently have an Amazon Visa or Prime Visa credit card. The Gift Card is only awarded to new cardmembers and at the time of card approval. The Gift Card cannot be used for other gift card purchases. Amazon.com Gift Cards are issued by ACI Gift Cards, Inc., a Washington company.`,
+    "$200 Amazon Gift Card": `Prime members, get a $200 Amazon Gift Card (limited-time offer through January 7, 2027; normally $150) instantly loaded into your Amazon account's Gift Card Balance on approval of your credit card application. This credit card is available to you if you do not currently have an Amazon Visa or Prime Visa credit card. The Gift Card is only awarded to new cardmembers and at the time of card approval. The Gift Card cannot be used for other gift card purchases. Amazon.com Gift Cards are issued by ACI Gift Cards, Inc., a Washington company.`,
 
     "5% Back at Amazon & Whole Foods": `You'll earn 5% back with an eligible Prime membership for each $1 of eligible purchases made using your card account at Amazon.com (including digital downloads, Amazon.com Gift Cards, Amazon Fresh orders, Amazon Prime subscriptions, and items sold by third-party merchants through Amazon.com's marketplace), Audible.com, Whole Foods Market locations in the United States, and the participating Amazon stores and sites. 5% back equates to $0.05 for each $1 spent (5 points). Not earned on purchases made via Amazon Pay, at international Amazon retail sites, or at international Whole Foods Markets. Eligible Prime memberships only apply to Amazon.com accounts and include annual/monthly Amazon Prime subscriptions and members of their Amazon Household, Amazon Prime Fresh, Amazon Family, Amazon Prime Student and trial memberships.`,
 
@@ -34,7 +34,7 @@
 
   const benefits = [
     // Sign-On Bonus (first year only)
-    { section: "Sign-On Bonus (First Year Only)", name: "$200 Amazon Gift Card", desc: "$200 Amazon Gift Card (limited-time; normally $150) loaded instantly on approval. Requires an eligible Prime membership.", min: 0, max: 200, default: 190, firstYearOnly: true },
+    { section: "Sign-On Bonus (First Year Only)", name: "$200 Amazon Gift Card", desc: "$200 Amazon Gift Card (limited-time through 1/7/27; normally $150) loaded instantly on approval. Requires an eligible Prime membership.", min: 0, max: 200, default: 190, firstYearOnly: true },
 
     // Earning Potential (annual estimate)
     { section: "Earning Potential (annual estimate)", name: "5% Back at Amazon & Whole Foods", desc: "5% back at Amazon.com, Audible, and Whole Foods Market with an eligible Prime membership. Estimate annual dollar value earned.", min: 0, max: 1000, default: 30, comment: "Requires an eligible Prime membership (otherwise 3%). Unlimited, no cap. Does not include Prime membership cost — factor that in separately when comparing to the Amazon Visa." },
@@ -60,7 +60,7 @@
   const card = {
     id: 'chase-prime-visa',
     detailUrl: 'chase-prime-visa.html',
-    name: 'Prime Visa',
+    name: 'Amazon Prime Visa',
     issuer: 'Chase',
     network: 'Visa Signature',
     type: 'Personal',
